@@ -1,1 +1,1 @@
-![Klassendiagramm_Quixx](https://user-images.githubusercontent.com/88612168/220768362-bb2ce122-db92-4446-a126-81e0f7cff58e.svg)
+![Klassendiagramm_Quixx](https://user-images.githubusercontent.com/88612168/220768809-9d43af84-fbfe-4056-835a-2b0890744553.png)
